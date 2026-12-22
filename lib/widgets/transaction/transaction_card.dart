@@ -23,32 +23,9 @@ class TransactionCard extends StatelessWidget {
     return Container(
       margin: const EdgeInsets.only(bottom: 16),
       decoration: BoxDecoration(
-        gradient: LinearGradient(
-          colors: [
-            const Color(0xFF1C1C1E),
-            Color.alphaBlend(
-              category.color.withOpacity(0.1),
-              const Color(0xFF1C1C1E),
-            ),
-          ],
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-        ),
+        color: const Color(0xFF18181B),
         borderRadius: BorderRadius.circular(16),
-        boxShadow: [
-          BoxShadow(
-            color: category.color.withOpacity(0.2),
-            blurRadius: 10,
-            spreadRadius: 1,
-            offset: const Offset(0, 4),
-          ),
-          BoxShadow(
-            color: Colors.black.withOpacity(0.3),
-            blurRadius: 8,
-            offset: const Offset(0, 4),
-          ),
-        ],
-        border: Border.all(color: category.color.withOpacity(0.3), width: 1),
+        border: Border.all(color: const Color(0xFF27272A), width: 1),
       ),
       child: Material(
         color: Colors.transparent,
@@ -68,15 +45,8 @@ class TransactionCard extends StatelessWidget {
                     child: Container(
                       padding: const EdgeInsets.all(12),
                       decoration: BoxDecoration(
-                        color: category.color.withOpacity(0.2),
+                        color: category.color.withOpacity(0.14),
                         borderRadius: BorderRadius.circular(12),
-                        boxShadow: [
-                          BoxShadow(
-                            color: category.color.withOpacity(0.3),
-                            blurRadius: 8,
-                            spreadRadius: 1,
-                          ),
-                        ],
                       ),
                       child: Icon(
                         category.icon,

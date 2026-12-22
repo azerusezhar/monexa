@@ -157,14 +157,7 @@ class _BottomNavigationState extends State<BottomNavigation>
           elevation: 12,
           child: Container(
             height: 60,
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topCenter,
-                end: Alignment.bottomCenter,
-
-                colors: [const Color(0xFF2A2A2A), const Color(0xFF232323)],
-              ),
-            ),
+            color: const Color(0xFF18181B),
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: <Widget>[
@@ -231,20 +224,9 @@ class _BottomNavigationState extends State<BottomNavigation>
                 duration: const Duration(milliseconds: 300),
                 width: 60,
                 height: 60,
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                   shape: BoxShape.circle,
-                  gradient: LinearGradient(
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
-                    colors: [Colors.purple.shade300, Colors.purple.shade700],
-                  ),
-                  boxShadow: [
-                    BoxShadow(
-                      color: Colors.purple.withOpacity(0.6),
-                      blurRadius: 12,
-                      spreadRadius: _isExpanded ? 2 : 0,
-                    ),
-                  ],
+                  color: Color(0xFF7F3DFF),
                 ),
                 child: AnimatedRotation(
                   turns: _isExpanded ? 0.125 : 0,

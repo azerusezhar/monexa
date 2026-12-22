@@ -810,22 +810,11 @@ class _BudgetPageState extends State<BudgetPage> with TickerProviderStateMixin {
                         8, // Increased vertical padding for better touch area
                   ),
                   decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      colors: [Colors.grey[800]!, const Color(0xFF2C2C2E)],
-                      begin: Alignment.topLeft,
-                      end: Alignment.bottomRight,
-                    ),
+                    color: const Color(0xFF18181B),
                     borderRadius: BorderRadius.circular(20),
-                    boxShadow: [
-                      BoxShadow(
-                        color: Colors.black.withOpacity(0.3),
-                        blurRadius: 8,
-                        offset: const Offset(0, 3),
-                      ),
-                    ],
                     border: Border.all(
-                      color: const Color(0xFF7F3DFF).withOpacity(0.3),
-                      width: 0.5,
+                      color: const Color(0xFF27272A),
+                      width: 1,
                     ),
                   ),
                   child: Row(
@@ -873,13 +862,7 @@ class _BudgetPageState extends State<BudgetPage> with TickerProviderStateMixin {
           ),
         ],
         flexibleSpace: Container(
-          decoration: const BoxDecoration(
-            gradient: LinearGradient(
-              colors: [Color(0xFF1A1A1A), Color(0xFF000000)],
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-            ),
-          ),
+          color: Colors.black,
         ),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(
@@ -1197,25 +1180,12 @@ class _BudgetPageState extends State<BudgetPage> with TickerProviderStateMixin {
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        gradient: LinearGradient(
-          colors: [
-            const Color(0xFF2C2C2E),
-            Color.alphaBlend(
-              const Color(0xFF7F3DFF).withOpacity(0.15),
-              const Color(0xFF2C2C2E),
-            ),
-          ],
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-        ),
+        color: const Color(0xFF18181B),
         borderRadius: BorderRadius.circular(20),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withOpacity(0.3),
-            blurRadius: 10,
-            offset: const Offset(0, 5),
-          ),
-        ],
+        border: Border.all(
+          color: const Color(0xFF27272A),
+          width: 1,
+        ),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

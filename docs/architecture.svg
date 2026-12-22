@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1253.873 282.65000000000003" width="1253.873" height="282.65000000000003" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="User" data-to="Flutter" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="153.086,126.42500000000001 201.086,126.42500000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Flutter" data-to="Auth" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="307.503,126.425 325.50300000000004,126.425 325.50300000000004,90.9 343.50300000000004,90.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Flutter" data-to="Main" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="307.503,126.425 325.50300000000004,126.425 325.50300000000004,188.25 343.50300000000004,188.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Auth" data-to="SupaService" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="466.22200000000004,90.9 517.186,90.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Main" data-to="Screens" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="472.15000000000003,188.25 517.186,188.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Screens" data-to="SupaClient" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="810.335,188.25 852.2630000000001,188.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SupaService" data-to="GoogleAuth" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="667.322,90.9 695.84,90.9 695.84,58.45 724.3580000000001,58.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SupaService" data-to="SupaAuth" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="667.322,90.9 695.84,90.9 695.84,123.35000000000001 852.2630000000001,123.35000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SupaClient" data-to="SupaDB" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="989.8020000000001,188.25 1012.32,188.25 1012.32,152.3 1034.8380000000002,152.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SupaClient" data-to="SupaStorage" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="989.8020000000001,188.25 1012.32,188.25 1012.32,224.2 1034.838,224.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="User" data-label="Mobile User" data-shape="stadium">
+  <rect x="40" y="107.975" width="113.086" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="96.543" y="126.425" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Mobile User</text>
+</g>
+<g class="node" data-id="Flutter" data-label="Flutter App" data-shape="rectangle">
+  <rect x="201.086" y="107.975" width="106.41699999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="254.2945" y="126.425" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Flutter App</text>
+</g>
+<g class="node" data-id="Auth" data-label="Auth Screens" data-shape="rectangle">
+  <rect x="343.50300000000004" y="72.45" width="122.719" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="404.86250000000007" y="90.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Auth Screens</text>
+</g>
+<g class="node" data-id="Main" data-label="MainContainer" data-shape="rectangle">
+  <rect x="343.50300000000004" y="169.8" width="128.647" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="407.8265" y="188.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">MainContainer</text>
+</g>
+<g class="node" data-id="SupaService" data-label="SupabaseService" data-shape="rectangle">
+  <rect x="517.186" y="72.45" width="150.13599999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="592.254" y="90.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">SupabaseService</text>
+</g>
+<g class="node" data-id="Screens" data-label="Dashboard / Transactions / Budget / Profile" data-shape="rectangle">
+  <rect x="517.186" y="169.8" width="293.149" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="663.7605000000001" y="188.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Dashboard / Transactions / Budget / Profile</text>
+</g>
+<g class="node" data-id="SupaClient" data-label="Supabase Client" data-shape="rectangle">
+  <rect x="852.2630000000001" y="169.8" width="137.539" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="921.0325000000001" y="188.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Supabase Client</text>
+</g>
+<g class="node" data-id="GoogleAuth" data-label="Google Sign-In" data-shape="rectangle">
+  <rect x="724.3580000000001" y="40" width="126.424" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="787.57" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Google Sign-In</text>
+</g>
+<g class="node" data-id="SupaAuth" data-label="Supabase Auth" data-shape="rectangle">
+  <rect x="852.2630000000001" y="104.9" width="131.611" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="918.0685000000001" y="123.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Supabase Auth</text>
+</g>
+<g class="node" data-id="SupaDB" data-label="Supabase PostgreSQL" data-shape="cylinder">
+  <rect x="1034.8380000000002" y="133.85000000000002" width="179.03499999999997" height="36.900000000000006" fill="var(--_node-fill)" stroke="none" />
+  <line x1="1034.8380000000002" y1="133.85000000000002" x2="1034.8380000000002" y2="170.75000000000003" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1213.873" y1="133.85000000000002" x2="1213.873" y2="170.75000000000003" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="1124.3555000000001" cy="170.75" rx="89.51749999999998" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="1124.3555000000001" cy="133.85000000000002" rx="89.51749999999998" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1124.3555000000001" y="152.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Supabase PostgreSQL</text>
+</g>
+<g class="node" data-id="SupaStorage" data-label="Supabase Storage" data-shape="rectangle">
+  <rect x="1034.838" y="205.75" width="152.359" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1111.0175" y="224.2" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Supabase Storage</text>
+</g>
+</svg>

@@ -1,5 +1,5 @@
 name: monexa
-description: "A new Flutter project."
+description: "Personal finance and budgeting mobile application built with Flutter and Supabase."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -36,7 +36,7 @@ dependencies:
   flutter_dotenv: ^5.2.1
   url_launcher: ^6.3.1
   shared_preferences: ^2.5.3
-  google_fonts: ^6.2.1
+  google_fonts: ^6.3.0
   image_picker: ^1.1.2
   crypto: ^3.0.6
   fl_chart: ^1.0.0

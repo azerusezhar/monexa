@@ -1,6 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.example.monexa"> <!-- Ganti sesuai package kamu -->
 
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:label="monexa"
         android:name="${applicationName}"

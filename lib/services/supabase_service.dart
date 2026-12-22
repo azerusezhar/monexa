@@ -1,5 +1,6 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:google_sign_in/google_sign_in.dart';
+import 'package:monexa/utils/constants.dart';
 
 class SupabaseService {
   final SupabaseClient client;
@@ -8,10 +9,14 @@ class SupabaseService {
 
   // Sign in dengan Google
   Future<void> signInWithGoogle() async {
-    const webClientId = '47596589937-8nhal7stp55mb29r5osdr0ueans4m77b.apps.googleusercontent.com';
+    final webClientId = Constants.googleWebClientId;
+    if (webClientId.isEmpty) {
+      throw 'GOOGLE_WEB_CLIENT_ID is not configured in .env.';
+    }
     final GoogleSignIn googleSignIn = GoogleSignIn(serverClientId: webClientId);
     final googleUser = await googleSignIn.signIn();
-    final googleAuth = await googleUser!.authentication;
+    if (googleUser == null) return;
+    final googleAuth = await googleUser.authentication;
     final accessToken = googleAuth.accessToken;
     final idToken = googleAuth.idToken;
     if (accessToken == null) {
